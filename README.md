@@ -5,7 +5,7 @@
 **Automação visual rápida para Windows — grave, edite e execute tarefas repetitivas sem precisar programar.**
 
 [![Baixar Última Versão](https://img.shields.io/badge/Download-Última_Versão_(Windows_x64)-0d9488?style=for-the-badge&logo=windows)](https://github.com/wolly0x/el-gravador/releases/latest)
-[![Versão](https://img.shields.io/badge/Versão-3.0.7-1e293b?style=for-the-badge)](https://github.com/wolly0x/el-gravador/releases)
+[![Versão](https://img.shields.io/badge/Versão-3.0.8-1e293b?style=for-the-badge)](https://github.com/wolly0x/el-gravador/releases)
 
 </div>
 
@@ -22,7 +22,12 @@
 
 ---
 
-## 🆕 Novidades da v3.0.7
+## 🆕 Novidades da v3.0.8
+
+- **Exclusão total no modo Selecionar corrigida:** ao usar **Selecionar tudo** e excluir todos os passos do fluxo, a lista agora é limpa imediatamente (corrigindo o bug em que `stepSignature` vazio impedia a re-renderização e deixava itens fantasmas na tela).
+- **Atalhos no modo de seleção:** `Delete` exclui todos os passos marcados quando em modo de seleção, `Ctrl+A` seleciona todos os passos na aba Fluxo e `Esc` sai do modo de seleção.
+
+### Destaques anteriores (v3.0.7)
 
 - **Contrato EULA oficial:** adicionado `EULA.txt` ao aplicativo e ao instalador Windows.
 - **Digitação com acentos corrigida:** eliminada a duplicação de acentos soltos durante a gravação (como `"Relat´órios"` ou `"correç~ão"`).
